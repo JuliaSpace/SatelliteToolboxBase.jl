@@ -7,12 +7,18 @@
 using Test
 
 using Dates
+using Downloads
 using LinearAlgebra
+using Sockets
 
 using Aqua
 using JET
 using SatelliteToolboxBase
 using StaticArrays
+
+@testset "Downloads" verbose = true begin
+    include("./downloads.jl")
+end
 
 @testset "Ellipsoids" verbose = true begin
     include("./ellipsoid.jl")

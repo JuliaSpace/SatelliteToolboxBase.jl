@@ -1,6 +1,7 @@
 module SatelliteToolboxBase
 
 using Dates
+using Downloads
 using LinearAlgebra
 using StyledStrings
 
@@ -31,6 +32,7 @@ include("./constants.jl")
 ############################################################################################
 
 include("./helpers.jl")
+include("./downloads.jl")
 include("./interfaces.jl")
 include("./storage.jl")
 

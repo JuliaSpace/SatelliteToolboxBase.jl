@@ -1,6 +1,14 @@
 SatelliteToolboxBase.jl Changelog
 =================================
 
+Version 2.2.0
+-------------
+
+- ![Feature][badge-feature] Add the function `download_file` to download files and cache
+  them locally. The cached file expires when the timestamp of the remote file, or the
+  current time, is later than the recorded timestamp plus a configurable period. It is not
+  exported.
+
 Version 2.1.0
 -------------
 
